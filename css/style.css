@@ -7,6 +7,7 @@ button {
                 #btn2 {
                     background-color: red;
                     color: white;
+           
                     padding: 18px;
                     border-radius: 5px;
 
@@ -16,4 +17,7 @@ button {
                     border-radius: 5px;
                     padding: 18px;
                     color: black;
+                }
+                #aboutpara{
+                    color: purple;
                 }
